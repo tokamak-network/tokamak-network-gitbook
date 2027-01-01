@@ -5,7 +5,7 @@ description: Earn rewards through staking.
 # Staking reward
 
 {% hint style="info" %}
-This walkthrough describes the staking dApp interface. Since the official website is no longer hosted, follow these steps in the **community edition** (self-hosted or community-hosted), which shares the same interface.
+This walkthrough describes the staking dApp interface. Follow these steps in the **community edition**, either at [staking.tokamak.network](https://staking.tokamak.network/) or self-hosted.
 {% endhint %}
 
 To receive unclaimed staking rewards, move them to "Your Staked" by following these steps:
