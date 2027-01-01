@@ -6,7 +6,7 @@ description: >-
 
 # Interact via Etherscan
 
-Because the official staking website is no longer hosted, the most reliable way to use staking is to call the contract functions directly on Etherscan. You connect your wallet on Etherscan, then use the **Read** tabs to query information and the **Write** tabs to send transactions.
+The most reliable way to use staking, with no dependency on any website, is to call the contract functions directly on Etherscan. You connect your wallet on Etherscan, then use the **Read** tabs to query information and the **Write** tabs to send transactions.
 
 {% hint style="info" %}
 You can request support through [GitHub issues](https://github.com/tokamak-network/TokamakStaking/issues).

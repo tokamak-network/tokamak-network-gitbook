@@ -10,7 +10,7 @@ description: Introducing Tokamak Network's staking system.
 Staking itself is fully on-chain and keeps running through the smart contracts. You can still use it in two ways:
 
 * **Etherscan** — interact with the staking contracts directly on-chain. This works regardless of any frontend and is the most reliable option. See [Interact via Etherscan](interact-via-etherscan.md).
-* **Community edition** — a community-maintained version of the staking dApp that you can self-host, or use through a community-hosted instance (see the **How to use staking** section below).
+* **Community edition** — a community-maintained version of the staking dApp that you can self-host, or use at [staking.tokamak.network](https://staking.tokamak.network/), hosted by Tokamak Network (see the **How to use staking** section below).
 {% endhint %}
 
 {% hint style="info" %}
@@ -32,15 +32,15 @@ Tokamak Network’s staking is used to select the DAO committee members that can
 
 ### 2. How to use staking
 
-Because the official website is no longer hosted, choose one of the following access methods:
+Choose one of the following access methods:
 
-<table><thead><tr><th width="220">Method</th><th>What it is</th><th>When to use it</th></tr></thead><tbody><tr><td><strong>Etherscan</strong></td><td>Call the staking contract functions directly from the Etherscan "Read/Write Contract" tabs.</td><td>Always available, no dependency on any frontend. Recommended for stake, unstake, restake, withdraw, and claiming rewards. See <a href="interact-via-etherscan.md">Interact via Etherscan</a>.</td></tr><tr><td><strong>Community edition (self-hosted)</strong></td><td>Run the open-source staking frontend yourself by following the repository guide.</td><td>If you want the familiar dApp UI and prefer to host it yourself. Repo: <a href="https://github.com/tokamak-network/staking-community-version">staking-community-version</a>.</td></tr><tr><td><strong>Community edition (community-hosted)</strong></td><td>A community member hosts a public instance of the frontend.</td><td>For convenience, if you accept the risk (see warning below). Instance: <a href="https://staking.tokamak.network/">staking.tokamak.network</a>.</td></tr></tbody></table>
+<table><thead><tr><th width="220">Method</th><th>What it is</th><th>When to use it</th></tr></thead><tbody><tr><td><strong>Etherscan</strong></td><td>Call the staking contract functions directly from the Etherscan "Read/Write Contract" tabs.</td><td>Always available, no dependency on any frontend. Recommended for stake, unstake, restake, withdraw, and claiming rewards. See <a href="interact-via-etherscan.md">Interact via Etherscan</a>.</td></tr><tr><td><strong>Community edition (self-hosted)</strong></td><td>Run the open-source staking frontend yourself by following the repository guide.</td><td>If you want the familiar dApp UI and prefer to host it yourself. Repo: <a href="https://github.com/tokamak-network/staking-community-version">staking-community-version</a>.</td></tr><tr><td><strong>Community edition (hosted by Tokamak Network)</strong></td><td>Tokamak Network hosts a public instance of the community edition.</td><td>For convenience, if you accept the terms in the warning below. Address: <a href="https://staking.tokamak.network/">staking.tokamak.network</a>.</td></tr></tbody></table>
 
 {% hint style="danger" %}
-Community-hosted links are operated by community members and are **not endorsed by Tokamak Network**. Use them at your own risk — Tokamak Network provides no guarantee or support for these links. When in doubt, self-host the community edition or use Etherscan directly. Always confirm contract addresses against the [Contract addresses](contract-addresses.md) page before signing any transaction.
+Tokamak Network hosts the community edition at staking.tokamak.network for convenience and provides it **as is, without any warranty**. Use it at your own risk. When in doubt, self-host the community edition or use Etherscan directly. Always confirm contract addresses against the [Contract addresses](contract-addresses.md) page before signing any transaction.
 {% endhint %}
 
-The pages below ([Stake](stake.md), [Withdraw](withdraw.md), [Staking reward](staking-reward.md)) describe the staking dApp interface. The community edition shares the same interface, so these walkthroughs apply when you self-host or use a community-hosted instance.
+The pages below ([Stake](stake.md), [Withdraw](withdraw.md), [Staking reward](staking-reward.md)) describe the staking dApp interface. The community edition shares the same interface, so these walkthroughs apply when you self-host or use staking.tokamak.network.
 
 ### 3. Page Information
 
